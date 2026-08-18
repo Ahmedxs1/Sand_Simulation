@@ -1,0 +1,40 @@
+
+### `.gitignore`
+
+```gitignore
+# Build output
+/build/
+
+# Native executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# WebAssembly / Emscripten generated files
+*.wasm
+*.js
+*.data
+*.html.mem
+
+# Emscripten temporary files
+.emscripten_cache/
+emscripten_cache/
+.cache/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
