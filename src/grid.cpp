@@ -1,4 +1,5 @@
 #include"grid.hpp"
+#include"pen.hpp"
 #include<raylib.h>
 #include<iostream>
 #include <random>
@@ -65,9 +66,18 @@ void Grid::drawText(char penMode){
 
 }
 
-void Grid::add_particle(char particle, int row, int col){
+void Grid::add_particle(Mode pen_mode , int row, int col){
     if(row < 0 || row >= rows || col < 0 || col >= cols) return;
-    cells[row][col] = particle;
+    char particle;
+    switch (pen_mode) {
+        case Mode::S:    
+            cells[row][col] = 'S';
+            break;
+        case Mode::R:
+            cells[row][col] = 'R';
+            break;
+
+    }
 }
 
 void Grid::delete_rock(int row, int col){

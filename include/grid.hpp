@@ -1,4 +1,8 @@
+#pragma once
+
 #include <random>
+
+enum class Mode;
 
 class Grid{
 private:
@@ -12,7 +16,7 @@ public:
 	Grid();
 	~Grid();
 	void draw();
-	void add_particle(char particle, int row, int col);
+	void add_particle(Mode pen_mode , int row, int col);
 	void delete_rock(int row, int col);
 	int get_cell_size();
 	void reset_grid();

@@ -8,10 +8,10 @@ Pen::~Pen(){
 	return;
 }
 
-char Pen::getMode(){
+Mode Pen::getMode(){
 	return mode;
 }
 
-void Pen::setMode(char modeChar){
-	mode = modeChar;
+void Pen::setMode(Mode mode){
+	this->mode = mode;
 }

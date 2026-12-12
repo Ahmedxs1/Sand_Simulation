@@ -1,12 +1,20 @@
+#pragma once
+
+enum class Mode {
+    S,
+    E,
+    R
+};
+
 class Pen
 {
 private:
-	char mode;
+	Mode mode;
 public:
 	Pen();
 	~Pen();
 	
-	char getMode();
-	void setMode(char modeChar);
+    void setMode(Mode mode);
+	Mode getMode();
 
 };
